@@ -1,0 +1,29 @@
+{
+  "name": "sqizzo-bot-tt",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "dev": "nodemon bot.js",
+    "start": "node bot.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "author": "sqizzo",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.12",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2",
+    "nodemon": "^3.1.10",
+    "open": "^10.2.0",
+    "play-dl": "^1.9.7",
+    "play-sound": "^1.1.6",
+    "spotify-web-api-node": "^5.0.2",
+    "tiktok-live-connector": "^2.1.0",
+    "youtube-search-api": "^2.0.1",
+    "ytdl-core": "npm:@distube/ytdl-core@^4.16.12"
+  }
+}
